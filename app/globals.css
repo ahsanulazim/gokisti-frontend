@@ -1,26 +1,21 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@plugin "daisyui" {
+  themes:
+    light --default,
+    dark --prefersdark;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --breakpoint-xs: 480px;
+  --color-main: #062102;
+  --color-main-secondary: #cef13f;
+  --color-main-secondary-light: #dff680;
+  --font-hind-siliguri: var(--font-hind-siliguri);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.btn-main-secondary {
+  @apply bg-main-secondary border-main-secondary text-main hover:bg-main-secondary-light! hover:border-main-secondary-light!;
 }
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.btn-outline-main-secondary {
+  @apply bg-transparent! border-main-secondary text-main-secondary shadow-none hover:bg-main-secondary! hover:text-main!;
 }
