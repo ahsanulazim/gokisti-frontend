@@ -8,11 +8,15 @@
 @theme {
   --breakpoint-xs: 480px;
   --color-main: #062102;
+  --color-main-dark: #051702;
   --color-main-secondary: #cef13f;
   --color-main-secondary-light: #dff680;
   --font-hind-siliguri: var(--font-hind-siliguri);
 }
 
+.btn-main-primary {
+  @apply bg-main border-main text-main-secondary hover:bg-main-dark hover:border-main-dark;
+}
 .btn-main-secondary {
   @apply bg-main-secondary border-main-secondary text-main hover:bg-main-secondary-light! hover:border-main-secondary-light!;
 }

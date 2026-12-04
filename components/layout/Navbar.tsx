@@ -56,7 +56,7 @@ const Navbar = () => {
           </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-lg menu-horizontal px-1 font-semibold">
+          <ul className="menu xl:menu-lg menu-horizontal px-1 font-semibold">
             <li>
               <Link href="/">হোম</Link>
             </li>
@@ -73,7 +73,7 @@ const Navbar = () => {
         </div>
         <div className="navbar-end">
           <Link href="/login">
-            <button className="btn lg:btn-lg btn-main-secondary">লগিন</button>
+            <button className="btn xl:btn-lg btn-main-secondary">লগিন</button>
           </Link>
         </div>
       </div>
